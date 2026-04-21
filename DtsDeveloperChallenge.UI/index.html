@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DTS Tasks</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="header">
+        <div>
+          <h1>Task Manager</h1>
+          <p class="subtitle">Create, update, and track your tasks</p>
+        </div>
+        <div class="status-pill" id="api-status">API: Not connected</div>
+      </header>
+
+      <section class="card">
+        <h2>Create Task</h2>
+        <form id="create-form" class="form">
+          <div class="row">
+            <div class="field">
+              <label for="title">Title</label>
+              <input id="title" name="title" type="text" required placeholder="Task title" />
+            </div>
+            <div class="field">
+              <label for="status">Status</label>
+              <select id="status" name="status">
+                <option value="Pending">Pending</option>
+                <option value="In Progress">In Progress</option>
+                <option value="Completed">Completed</option>
+              </select>
+            </div>
+          </div>
+          <div class="row">
+            <div class="field">
+              <label for="description">Description (optional)</label>
+              <input id="description" name="description" type="text" placeholder="Task description" />
+            </div>
+            <div class="field">
+              <label for="dueDate">Due date/time</label>
+              <input id="dueDate" name="dueDate" type="datetime-local" required />
+            </div>
+          </div>
+          <div class="actions">
+            <button type="submit" class="btn primary">Create Task</button>
+            <button type="reset" class="btn">Clear</button>
+          </div>
+        </form>
+      </section>
+
+      <section class="card">
+        <div class="card-header">
+          <h2>Tasks</h2>
+          <div class="tools">
+            <button id="refresh-btn" class="btn">Refresh</button>
+          </div>
+        </div>
+        <div id="empty-state" class="empty">No tasks yet. Create one above.</div>
+        <div class="table" id="task-table"></div>
+      </section>
+
+      <section class="card" id="edit-section" hidden>
+        <h2>Update Task Status</h2>
+        <form id="edit-form" class="form">
+          <input id="edit-id" type="hidden" />
+          <div class="row">
+            <div class="field">
+              <label for="edit-task-title">Task</label>
+              <input id="edit-task-title" type="text" disabled />
+            </div>
+            <div class="field">
+              <label for="edit-status">New Status</label>
+              <select id="edit-status">
+                <option value="Pending">Pending</option>
+                <option value="In Progress">In Progress</option>
+                <option value="Completed">Completed</option>
+              </select>
+            </div>
+          </div>
+          <div class="actions">
+            <button type="submit" class="btn primary">Update Status</button>
+            <button type="button" id="cancel-edit" class="btn">Cancel</button>
+          </div>
+        </form>
+      </section>
+    </div>
+
+    <script src="app.js?v=2"></script>
+  </body>
+</html>

@@ -1,0 +1,31 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DtsDeveloperChallenge", "DtsDeveloperChallenge.API/DtsDeveloperChallenge.csproj", "{D036009B-0AC5-CB53-9C6C-3EE19A592F82}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DtsDeveloperChallenge.Tests", "DtsDeveloperChallenge.Tests/DtsDeveloperChallenge.Tests.csproj", "{E147119C-1B5A-4D5A-8C3D-4F5E6G7H8I9J}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D036009B-0AC5-CB53-9C6C-3EE19A592F82}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D036009B-0AC5-CB53-9C6C-3EE19A592F82}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D036009B-0AC5-CB53-9C6C-3EE19A592F82}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D036009B-0AC5-CB53-9C6C-3EE19A592F82}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E147119C-1B5A-4D5A-8C3D-4F5E6G7H8I9J}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E147119C-1B5A-4D5A-8C3D-4F5E6G7H8I9J}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E147119C-1B5A-4D5A-8C3D-4F5E6G7H8I9J}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E147119C-1B5A-4D5A-8C3D-4F5E6G7H8I9J}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {798B6C85-3EF4-4737-A2C2-1574541BB6F4}
+	EndGlobalSection
+EndGlobal
+
