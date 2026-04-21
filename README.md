@@ -11,13 +11,17 @@ DtsDeveloperChallenge/
 │   │   └── TasksController.cs           # API endpoints
 │   ├── Models/
 │   │   ├── TaskItem.cs                  # Task data model
-│   │   └── StatusUpdateRequest.cs       # Status update request DTO
+│   │   ├── TaskCreateRequest.cs         # Create task request DTO
+│   │   ├── TaskStatusUpdateRequest.cs   # Status update request DTO
+│   │   └── TaskStatusValues.cs         # Allowed status constants
 │   ├── Repositories/
 │   │   ├── ITaskRepository.cs           # Data access interface
 │   │   └── TaskRepository.cs            # Data access implementation
 │   ├── Services/
 │   │   ├── ITaskService.cs              # Service interface
 │   │   └── TaskService.cs               # Business logic layer
+│   ├── Data/
+│   │   └── AppDbContext.cs              # EF Core database context
 │   ├── Program.cs                       # Configuration and DI setup
 │   └── DtsDeveloperChallenge.csproj
 ├── DtsDeveloperChallenge.Tests/         # Unit Tests
@@ -94,7 +98,6 @@ dotnet test
 - `GET /api/tasks` - Retrieve all tasks
 - `GET /api/tasks/{id}` - Retrieve a task by ID
 - `POST /api/tasks` - Create a new task
-- `PUT /api/tasks/{id}` - Update a task (all properties)
 - `PATCH /api/tasks/{id}/status` - Update task status only
 - `DELETE /api/tasks/{id}` - Delete a task
 
@@ -146,18 +149,6 @@ curl http://localhost:5077/api/tasks
 ### Get a Specific Task
 ```bash
 curl http://localhost:5077/api/tasks/{id}
-```
-
-### Update a Task
-```bash
-curl -X PUT http://localhost:5077/api/tasks/{id} \
-  -H "Content-Type: application/json" \
-  -d '{
-    "title": "Updated title",
-    "description": "Updated description",
-    "status": "In Progress",
-    "dueDate": "2024-12-31T17:00:00Z"
-  }'
 ```
 
 ### Update Task Status

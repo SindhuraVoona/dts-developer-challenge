@@ -4,3 +4,6 @@
 *.user
 *.suo
 .DS_Store
+*.db
+*.db-shm
+*.db-wal
